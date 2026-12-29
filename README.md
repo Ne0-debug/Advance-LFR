@@ -2,9 +2,15 @@
 
 A suction-assisted competition line follower built around an Arduino, a 16-channel sensor array and a 3D-printed chassis.
 
-![3D printed parts](docs/parts.png)
+<p align="center">
+  <img src="docs/photos/dash-droid.jpg" alt="Dash-Droid line follower robot" width="360">
+</p>
 
-*Parts are not drawn to a common scale.*
+## Photos
+
+![Top view of Dash-Droid](docs/photos/top-view.jpg)
+
+![Side, underside and angled views of the robot](docs/photos/build-views.jpg)
 
 ## Competitions
 
@@ -57,6 +63,10 @@ The robot can be used as a maze solver running the flood fill algorithm, by maki
 | Status LED | 13 |
 
 ## 3D-printed parts
+
+![3D printed parts](docs/parts.png)
+
+*Parts are not drawn to a common scale.*
 
 Files are in [`3d`](3d). GitHub shows each one as a rotatable 3D model. The `xN` suffix in a filename is the number to print. Sizes are bounding boxes, taking the STL units as millimetres.
 
@@ -120,5 +130,5 @@ If a wheel turns the wrong way, change that motor's `DIR` logic in `driveMotors(
 ```
 firmware/   Arduino sketch
 3d/         STL files
-docs/       Images
+docs/       Photos and part renders
 ```
