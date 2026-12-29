@@ -6,6 +6,16 @@ A suction-assisted competition line follower built around an Arduino, a 16-chann
 
 *Parts are not drawn to a common scale.*
 
+## Competitions
+
+Participated in competitions held during:
+
+- Technoxian
+- IIT Delhi Tech Fest
+- IIT Jodhpur Techfest
+- Oneiros
+- TechIdeate
+
 ## Features
 
 - 16-sensor analog array (LFS-16A) with a weighted-position PD controller
@@ -22,7 +32,7 @@ A suction-assisted competition line follower built around an Arduino, a 16-chann
 | LFS-16A sensor array | 16 channels through a multiplexer |
 | 2 × N20 gear motors, 2000 RPM/ 1230 coreless motor| Driver must accept one PWM and one DIR signal per motor |
 | 1020 coreless motor and impeller | Switched by a MOSFET |
-|Dual DRV8874 Motor Drivers|
+| Dual DRV8874 motor drivers | |
 | Push button | Between pin 3 and GND |
 | 3D-printed parts | See below |
 
@@ -40,7 +50,7 @@ A suction-assisted competition line follower built around an Arduino, a 16-chann
 
 ## 3D-printed parts
 
-Files are in [`hardware/stl`](hardware/stl). GitHub shows each one as a rotatable 3D model. The `xN` suffix in a filename is the number to print. Sizes are bounding boxes, taking the STL units as millimetres.
+Files are in [`3d`](3d). GitHub shows each one as a rotatable 3D model. The `xN` suffix in a filename is the number to print. Sizes are bounding boxes, taking the STL units as millimetres.
 
 | File | Part | Qty | Size (mm) |
 |---|---|---|---|
@@ -102,6 +112,6 @@ If a wheel turns the wrong way, change that motor's `DIR` logic in `driveMotors(
 
 ```
 firmware/   Arduino sketch
-hardware/   STL files
+3d/         STL files
 docs/       Images
 ```
