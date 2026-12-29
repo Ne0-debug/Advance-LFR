@@ -24,6 +24,14 @@ Participated in competitions held during:
 - Pivot turns for sharp corners and for recovering a lost line
 - One-button start
 
+## Maze solving (possible extension)
+
+The robot can be used as a maze solver running the flood fill algorithm, by making the sensor logic junction-aware. The current firmware only follows lines. Maze solving would need:
+
+- Detecting junctions, turns and dead ends from the 16-sensor pattern
+- Tracking the robot's position in the maze, for example with wheel encoders
+- Storing a map and running flood fill to choose the turn at each junction
+
 ## Hardware
 
 | Part | Notes |
@@ -60,7 +68,6 @@ Files are in [`3d`](3d). GitHub shows each one as a rotatable 3D model. The `xN`
 | `sensormountx4.stl` | Sensor mount | 4 | 12.0 × 8.0 × 9.0 |
 | `sensor_sledgex4.stl` | Sensor sledge | 4 | 10.0 × 11.1 × 8.5 |
 | `newnewbasex2.stl` | Thin base plate | 2 | 32.0 × 28.0 × 0.7 |
-| `Protection_hlices_v6.STL` | Propeller guard | not specified | 237.0 × 144.2 × 11.9 |
 
 ## Upload the firmware
 
