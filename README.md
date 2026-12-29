@@ -2,6 +2,12 @@
 
 A suction-assisted competition line follower built around an Arduino, a 16-channel sensor array and a 3D-printed chassis.
 
+## Abstract
+
+Line-following robots that run at high speed are limited by wheel grip and by how quickly they can sense and correct their position. This project presents **Dash-Droid**, a competition line follower that addresses both. A motor-driven impeller creates suction under a 3D-printed chassis, adding downforce with little added weight. A 16-channel LFS-16A sensor array estimates the position of the line as a weighted average, and a proportional-derivative (PD) controller running on an ATmega328P steers two N20 geared motors. The robot calibrates a separate threshold for every sensor at power-up, pivots in place on sharp turns, and searches toward the side where the line was last seen if it loses it. Dash-Droid has participated in competitions held during Technoxian and several college tech fests. The platform can also be extended into a maze solver by adding junction detection and the flood fill algorithm.
+
+**Keywords:** line follower robot, suction downforce, PD control, sensor array, Arduino, flood fill
+
 <p align="center">
   <img src="docs/photos/dash-droid.jpg" alt="Dash-Droid line follower robot" width="360">
 </p>
